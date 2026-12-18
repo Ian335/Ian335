@@ -1,6 +1,10 @@
 # Ian Musembi
 
-I study mechanical engineering at Seoul National University and graduate in February 2027. My work is on simulation and control for electric vehicle battery thermal management. My undergraduate thesis compares a reinforcement learning controller with a rule-based one for preheating a battery before DC fast charging.
+I study mechanical engineering at Seoul National University and graduate in February 2027. For my undergraduate thesis I work in the Advanced Energy Systems Lab on simulation and control for EV battery preconditioning before DC fast charging.
+
+The thesis compares a PPO controller with a rule-based one for preheating, using SUMO traffic, a GT-SUITE vehicle and battery model, and a reduced-order battery surrogate.
+
+The bigger question behind it, and what I am working on this winter: many preconditioning controllers hold the target pack temperature fixed, but the temperature that minimizes total stop time (driving plus charging) may change with charger power, arrival SOC and ambient conditions. I am setting up the simulation stack to test that hypothesis. It is not a result yet.
 
 ## Projects
 
