@@ -1,17 +1,17 @@
 # Ian Musembi
 
-I study mechanical engineering at Seoul National University and graduate in February 2027. For my undergraduate thesis I work in the Advanced Energy Systems Lab on simulation and control for EV battery preconditioning before DC fast charging.
+Mechanical engineering at Seoul National University, graduating February 2027. I build simulation models of vehicles and batteries, then check whether the numbers hold up.
 
-The thesis compares a PPO controller with a rule-based one for preheating, using SUMO traffic, a GT-SUITE vehicle and battery model, and a reduced-order battery surrogate.
+**[Portfolio](https://ianmecheng-portfolio.netlify.app/)** · **[LinkedIn](https://linkedin.com/in/ian-musembi-mechanicaleng)** · ianmusembi2002@snu.ac.kr
 
-The bigger question behind it, and what I am working on this winter: many preconditioning controllers hold the target pack temperature fixed, but the temperature that minimizes total stop time (driving plus charging) may change with charger power, arrival SOC and ambient conditions. I am setting up the simulation stack to test that hypothesis. It is not a result yet.
+| Project | Result | The check |
+|---|---|---|
+| [EV battery preheating](https://github.com/Ian335/ev-battery-preheat-control) | A three-number rule beat my PPO agent by 8.21 s with 28.6% less heater energy | Heater energy worked out by hand matches the simulation: 1,577.2 Wh |
+| [Lattice tensile specimens](https://github.com/Ian335/IIAD2024) | The triangular lattice carried 1,652 N, about three times the hexagonal one at similar mass | Simulation and test both put strut strength near 27 to 31 MPa |
+| [JengaCap](https://github.com/Ian335/JengaCap-Mechatronics-Contest-SNU-2025) | 1st of 16 teams and the HD Hyundai Grand Prize | 26.25 s cycle, read from the firmware |
+| [Autonomous LEGO car](https://github.com/Ian335/Ian335-HYUNDAI-2025-mobility-camp) | 3rd place, driving 2.5 times faster than the example program | Gain times speed is unchanged: 5 × 200 = 2 × 500 |
+| [Propeller robot](https://github.com/Ian335/ros2023) | 3rd of 18 teams | Color logic and RANSAC tested on data with known answers |
 
-## Projects
+**Now:** working out how the best battery temperature before fast charging shifts with charger power, state of charge and weather.
 
-- **ev-battery-preheat-control**: thesis code. SUMO traffic generation, a reduced-order battery surrogate, and PPO versus SOC-aware preheating control, with synthetic demonstration data.
-- **JengaCap Mechatronics Contest SNU 2025**: Arduino-based reverse-vending cap remover with IR sensing, servo lock and DC drive. Hyundai Grand Prize at the SNU mechatronics contest.
-- **Hyundai Smart Mobility Camp 2025**: LEGO SPIKE autonomous mini-car with lane following, traffic-light stop and go, and auto-parking. 3rd place.
-
-## Tools
-
-Python, SUMO and TraCI, FMPy, Stable-Baselines3, MATLAB and Simulink, C++ and Arduino
+**Tools:** MATLAB, Simulink, Simscape, Python, SolidWorks, Fusion 360, ANSYS, COMSOL, Arduino, Palantir Foundry
